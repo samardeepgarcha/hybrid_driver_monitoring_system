@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+Pillow
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+pygame
+mediapipe
